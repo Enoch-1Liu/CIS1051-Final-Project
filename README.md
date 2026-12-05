@@ -7,3 +7,6 @@ Here, we use the manim package to visualize the Fourier transform, a fundamental
 Please check out Documentation.ipynb, a Jupyter Notebook that explains our project and the math behind it in depth!
 
 As an additional "side project," we also created a streamlit interface that accepts 2d, 3d, and matrix functions to be visualized using manim/plotly. This interface is not hosted on the internet, however it can be run locally by running the code on your computer. 
+
+Fourier Transform Walkthrough (Part 1)
+https://youtu.be/ECz5qeTp8z0
