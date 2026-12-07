@@ -13,3 +13,10 @@ https://youtu.be/ECz5qeTp8z0
 
 Streamlit Interface and Dynamic Plot Walkthrough (Part 2)
 https://youtu.be/10BFrLPQtog
+
+## Explanation
+1. 'fourier_viz.py' is the main manim project and visualizes the video we made, found under the 'videos' folder called 'fourier_winding.mp4'.
+2. 'streamlit_test.py' is our original test project to create a streamlit interface, 'streamlit_3d_test_backup.py' (long name) is our final used code for the streamlit interface (yes it is final).
+3. 'dynamic_plot.py' is the powerhouse behind our streamlit interface and runs the graphs.
+4. 'Documentation.ipynb' is all the math behind 'fourier_viz.py' and explains in depth what the Fourier Transform is and what we did with it.
+5. 'Guide.md' if you want to run the code by yourself!
