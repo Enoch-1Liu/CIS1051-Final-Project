@@ -9,10 +9,10 @@ Please check out Documentation.ipynb, a Jupyter Notebook that explains our proje
 As an additional "side project," we also created a streamlit interface that accepts 2d, 3d, and matrix functions to be visualized using manim/plotly. This interface is not hosted on the internet, however it can be run locally by running the code on your computer. 
 
 Fourier Transform Walkthrough (Part 1)
-https://youtu.be/ECz5qeTp8z0
+https://youtu.be/ECz5qeTp8z0 (Enoch)
 
 Streamlit Interface and Dynamic Plot Walkthrough (Part 2)
-https://youtu.be/10BFrLPQtog
+https://youtu.be/10BFrLPQtog (Shivom)
 
 ## Explanation
 1. 'fourier_viz.py' is the main manim project and visualizes the video we made, found under the 'videos' folder called 'fourier_winding.mp4'.
