@@ -10,5 +10,6 @@ As an additional "side project," we also created a streamlit interface that acce
 
 Fourier Transform Walkthrough (Part 1)
 https://youtu.be/ECz5qeTp8z0
+
 Streamlit Interface and Dynamic Plot Walkthrough (Part 2)
 https://youtu.be/Z4Zw7lBfPOM
