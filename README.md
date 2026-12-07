@@ -14,9 +14,14 @@ https://youtu.be/ECz5qeTp8z0 (Enoch)
 Streamlit Interface and Dynamic Plot Walkthrough (Part 2)
 https://youtu.be/10BFrLPQtog (Shivom)
 
+Surface of Revolution Visualization Walkthrough (Part 3)
+https://youtu.be/hHdcb1URAzs (Hussam)
 ## Explanation
 1. 'fourier_viz.py' is the main manim project and visualizes the video we made, found under the 'videos' folder called 'fourier_winding.mp4'.
 2. 'streamlit_test.py' is our original test project to create a streamlit interface, 'streamlit_3d_test_backup.py' (long name) is our final used code for the streamlit interface (yes it is final).
 3. 'dynamic_plot.py' is the powerhouse behind our streamlit interface and runs the graphs.
-4. 'Documentation.ipynb' is all the math behind 'fourier_viz.py' and explains in depth what the Fourier Transform is and what we did with it.
-5. 'Guide.md' if you want to run the code by yourself!
+4. 'surface_test.py' is a streamlit interface for the surface revolution where users can input a function, set bounds, choose axis of rotation, and approximate volume and surface area.
+5. 'surface_graph.py' animates 2D and 3D graphs
+6. 'Documentation.ipynb' is all the math behind 'fourier_viz.py' and explains in depth what the Fourier Transform is and what we did with it.
+7. 'Guide.md' if you want to run the code by yourself!
+   
