@@ -12,4 +12,4 @@ Fourier Transform Walkthrough (Part 1)
 https://youtu.be/ECz5qeTp8z0
 
 Streamlit Interface and Dynamic Plot Walkthrough (Part 2)
-https://www.youtube.com/watch?v=10BFrLPQtog
+https://youtu.be/10BFrLPQtog
